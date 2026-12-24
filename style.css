@@ -522,3 +522,6 @@ details.crit{margin:4px 0 12px;padding:10px 14px;border:1px solid var(--line);bo
 details.crit summary{cursor:pointer;font-weight:700;color:var(--navy)}
 details.crit ul{margin:6px 0;padding-left:1.3em}
 details.crit p{margin:6px 0}
+/* カードの文から用語集へのリンク（点線の下線で「説明がある言葉」と分かるように） */
+a.gl{color:inherit;text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px}
+a.gl:hover{color:var(--navy)}
