@@ -377,7 +377,9 @@ a.chip[aria-current="page"]{background:var(--navy);border-color:var(--navy);colo
 .tip h3 .no{flex:none;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;font-size:14px;font-family:var(--f-mono);margin-top:-1px}
 .tip{border-left:4px solid var(--coral-line)}
 .tip p{padding-left:38px}
-@media (max-width:560px){.tip p{padding-left:0}}
+.tip ul{margin:8px 0 0;padding-left:58px}
+.tip li{margin:4px 0}
+@media (max-width:560px){.tip p{padding-left:0}.tip ul{padding-left:22px}}
 /* タブ＝サイトの大項目。紺の帯にして、ほかのボタンと見分けがつくようにする */
 nav.tabs{background:#24456E;border-color:#24456E;padding:6px}
 nav.tabs a{color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
